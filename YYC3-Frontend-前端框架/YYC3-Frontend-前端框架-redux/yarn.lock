@@ -1874,6 +1874,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.15":
+  version: 1.1.15
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.15"
+  checksum: 10/794fdc359780c727fd2ff6a43311a2fc33d836c0a1cfa8d0c3e3ee1f7adac0faeee359d8c9b03fa924c16c624f9587def64d265a5eb20583a0aac04db4dea46b
+  languageName: node
+  linkType: hard
+
 "@jridgewell/gen-mapping@npm:^0.3.2, @jridgewell/gen-mapping@npm:^0.3.5":
   version: 0.3.8
   resolution: "@jridgewell/gen-mapping@npm:0.3.8"
@@ -3152,6 +3159,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"balanced-match@npm:^4.0.2":
+  version: 4.0.4
+  resolution: "balanced-match@npm:4.0.4"
+  checksum: 10/fb07bb66a0959c2843fc055838047e2a95ccebb837c519614afb067ebfdf2fa967ca8d712c35ced07f2cd26fc6f07964230b094891315ad74f11eba3d53178a0
+  languageName: node
+  linkType: hard
+
 "binary-extensions@npm:^2.0.0":
   version: 2.3.0
   resolution: "binary-extensions@npm:2.3.0"
@@ -3175,6 +3189,15 @@ __metadata:
   dependencies:
     balanced-match: "npm:^1.0.0"
   checksum: 10/a61e7cd2e8a8505e9f0036b3b6108ba5e926b4b55089eeb5550cd04a471fe216c96d4fe7e4c7f995c728c554ae20ddfc4244cad10aef255e72b62930afd233d1
+  languageName: node
+  linkType: hard
+
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
+  dependencies:
+    balanced-match: "npm:^4.0.2"
+  checksum: 10/866be7cd4fb312524ff1da81d618c05c69b71c91971482584e9957a9c6b935c1426e68aba845e486b61654122ed8e4284eb8783c9623355840c8d506049997d6
   languageName: node
   linkType: hard
 
@@ -4636,6 +4659,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"glob@npm:^15.0.14":
+  version: 15.0.14
+  resolution: "glob@npm:15.0.14"
+  dependencies:
+    minimatch: "npm:^11.0.26"
+    path-scurry: "npm:^4.1.5"
+  checksum: 10/0be53d3802878224a2c16e8b0a48f0682eff4e3fa49081c821740927565d1f8e766e97f417e5efdb4f3241ff2207ac746d7bcf12cc29b4467b2bac4a10edaa6c
+  languageName: node
+  linkType: hard
+
 "glob@npm:^7.1.3":
   version: 7.2.3
   resolution: "glob@npm:7.2.3"
@@ -5497,6 +5530,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.26":
+  version: 11.0.33
+  resolution: "minimatch@npm:11.0.33"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.15"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10/8adc54a6170a033d36aae23ac01b6bf759971ee1f57235635a59db2423671e1da3b2ad3015fac434cc342c6d24984e7ac0e12094f1f4cd74b314cecb71775eed
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^3.0.5, minimatch@npm:^3.1.1, minimatch@npm:^3.1.2":
   version: 3.1.2
   resolution: "minimatch@npm:3.1.2"
@@ -5968,6 +6011,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-scurry@npm:^4.1.5":
+  version: 4.1.8
+  resolution: "path-scurry@npm:4.1.8"
+  checksum: 10/18b09199bfc4f947b00cf81c824a011bdc59d797ad7360f4cbaf45966a42f6a8c359a22f84e700fc2c91ee177bec9b6ae583f1cd433040848fdaf16f4bf5165f
+  languageName: node
+  linkType: hard
+
 "path-type@npm:^4.0.0":
   version: 4.0.0
   resolution: "path-type@npm:4.0.0"
@@ -6145,7 +6195,7 @@ __metadata:
     eslint-plugin-import: "npm:^2.29.1"
     eslint-plugin-react: "npm:^7.34.1"
     eslint-plugin-react-hooks: "npm:^4.6.0"
-    glob: "npm:^10.3.10"
+    glob: "npm:^15.0.14"
     netlify-plugin-cache: "npm:^1.0.3"
     prettier: "npm:^3.2.5"
     rimraf: "npm:^5.0.5"
